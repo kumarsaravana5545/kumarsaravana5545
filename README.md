@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Saravana Kumar R (Saro) 👋
 
-<!--
-**kumarsaravana5545/kumarsaravana5545** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Java Full Stack & AI Developer · Lead Developer of [ScryIQ](https://scryiq.com)**
+📍 Bengaluru, India · 🌐 [saravanakumardev.com](https://saravanakumardev.com)
 
-Here are some ideas to get you started:
+I build end-to-end enterprise software — scalable Java & Python backends, fast React interfaces, cross-platform mobile apps, cloud hosting, payments and production AI. I lead development of **ScryIQ**, an AI-powered intelligent document processing platform by **Scriptonet Analytics**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Tech I work with
+- **AI & LLMs:** Claude, GPT, Gemini, RAG pipelines, prompt engineering, AI agents, fine-tuning, OCR, Custom Vision
+- **AI Connectivity:** Model Context Protocol (MCP) — secure read-only connectors for Claude & ChatGPT
+- **Backend:** Java, Python, Node.js, REST APIs, microservices
+- **Frontend:** React.js, Tailwind CSS
+- **Mobile:** Capacitor, Android & iOS
+- **Cloud & DevOps:** Microsoft Azure, Docker, Linux, Netlify, Railway
+- **Data:** PostgreSQL, MySQL, Azure Cosmos DB, Redis
+- **Payments:** Stripe, Razorpay, PayU
+
+### 🚀 Flagship Product
+**[ScryIQ](https://scryiq.com)** — turns contracts, reports and compliance documents into actionable insights using RAG, LLMs and clause-level risk scoring. Built end to end: AI core, admin engine, security, cloud and billing.
+
+### 📫 Connect
+- 🌐 Portfolio: [saravanakumardev.com](https://saravanakumardev.com)
+- 💼 LinkedIn: [Saravana Kumar R](https://www.linkedin.com/in/saravana-kumar-r-489106325)
+- 📧 kumarsaravana5545@gmail.com
